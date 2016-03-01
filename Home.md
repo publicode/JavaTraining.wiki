@@ -1,1 +1,1 @@
-`***This repository contains the code from the book***`
+### `This repository contains the code from the book "Java Programming 24-Hour Trainer"`
